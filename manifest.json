@@ -1,0 +1,27 @@
+{
+  "modules": {
+    "1": {
+      "modeling": 150,
+      "kaz": 256,
+      "law": 250,
+      "physics": 253,
+      "philosophy": 253,
+      "probability": 250,
+      "analysis": 150,
+      "discrete": 246,
+      "algorithms": 250,
+      "ict": 253,
+      "physical": 100
+    },
+    "2": {
+      "modeling_m2": 150,
+      "philosophy_m2": 249,
+      "probability_m2": 250,
+      "analysis_m2": 150,
+      "discrete_m2": 250,
+      "ict_m2": 261,
+      "physical_m2": 97
+    }
+  },
+  "total": 3818
+}
