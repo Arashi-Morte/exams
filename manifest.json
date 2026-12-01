@@ -20,8 +20,9 @@
       "analysis_m2": 150,
       "discrete_m2": 250,
       "ict_m2": 261,
-      "physical_m2": 97
+      "physical_m2": 97,
+      "physics_m2": 248
     }
   },
-  "total": 3818
+  "total": 4066
 }
