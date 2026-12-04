@@ -22,8 +22,10 @@
       "ict_m2": 261,
       "physical_m2": 97,
       "physics_m2": 248,
-      "physical_y2_m2": 97
+      "physical_y2_m2": 97,
+      "algorithms_m2": 250,
+      "law_m2": 200
     }
   },
-  "total": 4163
+  "total": 4613
 }
