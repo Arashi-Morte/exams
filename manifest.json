@@ -24,8 +24,9 @@
       "physics_m2": 248,
       "physical_y2_m2": 97,
       "algorithms_m2": 250,
-      "law_m2": 200
+      "law_m2": 200,
+      "kaz_m2": 248
     }
   },
-  "total": 4613
+  "total": 4861
 }
